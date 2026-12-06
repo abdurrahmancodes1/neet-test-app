@@ -32,6 +32,7 @@ import { JEE_2027_PERIODIC_TEST } from '../data/jee2027PeriodicTableTest.js';
 import { JEE_2027_CHEMICAL_BONDING_TEST } from '../data/jee2027ChemicalBondingTest.js';
 import { JEE_2027_THERMO_PART1_TEST } from '../data/jee2027ThermodynamicsPart1Test.js';
 import { JEE_2027_THERMO_PART2_TEST } from '../data/jee2027ThermodynamicsPart2Test.js';
+import { JEE_2026_SCORE300_TEST_05 } from '../data/jee2026Score300Test05.js';
 
 const KNOWN_RELEASE_TIMESTAMPS = {
   'jee-2027-thermodynamics-part-2': new Date('2026-11-10T12:00:00Z').getTime(),
@@ -368,6 +369,7 @@ export default function ChapterTestsPage({
     JEE_2027_CHEMICAL_BONDING_TEST.id,
     JEE_2027_THERMO_PART1_TEST.id,
     JEE_2027_THERMO_PART2_TEST.id,
+    JEE_2026_SCORE300_TEST_05.id,
   ]);
 
   const uniquePlatformTests = allPlatformTests.filter(
@@ -422,6 +424,7 @@ export default function ChapterTestsPage({
   ];
 
   const builtinJee = [
+    JEE_2026_SCORE300_TEST_05,
     JEE_2027_THERMO_PART2_TEST,
     JEE_2027_THERMO_PART1_TEST,
     JEE_2027_CHEMICAL_BONDING_TEST,

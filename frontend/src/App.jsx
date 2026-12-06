@@ -23,6 +23,7 @@ import { JEE_2027_PERIODIC_TEST, JEE_2027_PERIODIC_QUESTIONS } from './data/jee2
 import { JEE_2027_CHEMICAL_BONDING_TEST, JEE_2027_CHEMICAL_BONDING_QUESTIONS } from './data/jee2027ChemicalBondingTest.js';
 import { JEE_2027_THERMO_PART1_TEST, JEE_2027_THERMO_PART1_QUESTIONS } from './data/jee2027ThermodynamicsPart1Test.js';
 import { JEE_2027_THERMO_PART2_TEST, JEE_2027_THERMO_PART2_QUESTIONS } from './data/jee2027ThermodynamicsPart2Test.js';
+import { JEE_2026_SCORE300_TEST_05, JEE_2026_SCORE300_TEST_05_QUESTIONS } from './data/jee2026Score300Test05.js';
 import AuthPage from './pages/AuthPage.jsx';
 import DashboardPage from './pages/DashboardPage.jsx';
 import AdminDashboardPage from './pages/AdminDashboardPage.jsx';
@@ -35,6 +36,10 @@ import ResultPage from './pages/ResultPage.jsx';
 const ACTIVE_TEST_KEY = 'neet_active_test_id';
 
 const ALL_TESTS = {
+  [JEE_2026_SCORE300_TEST_05.id]: {
+    ...JEE_2026_SCORE300_TEST_05,
+    questions: JEE_2026_SCORE300_TEST_05_QUESTIONS,
+  },
   [JEE_2027_THERMO_PART1_TEST.id]: {
     ...JEE_2027_THERMO_PART1_TEST,
     questions: JEE_2027_THERMO_PART1_QUESTIONS,

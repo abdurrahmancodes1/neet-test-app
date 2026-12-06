@@ -34,9 +34,14 @@ import { JEE_2027_PERIODIC_TEST, JEE_2027_PERIODIC_QUESTIONS } from '../data/jee
 import { JEE_2027_CHEMICAL_BONDING_TEST, JEE_2027_CHEMICAL_BONDING_QUESTIONS } from '../data/jee2027ChemicalBondingTest.js';
 import { JEE_2027_THERMO_PART1_TEST, JEE_2027_THERMO_PART1_QUESTIONS } from '../data/jee2027ThermodynamicsPart1Test.js';
 import { JEE_2027_THERMO_PART2_TEST, JEE_2027_THERMO_PART2_QUESTIONS } from '../data/jee2027ThermodynamicsPart2Test.js';
+import { JEE_2026_SCORE300_TEST_05, JEE_2026_SCORE300_TEST_05_QUESTIONS } from '../data/jee2026Score300Test05.js';
 
 // Central registry of all test suites with all possible alias keys
 const ALL_TEST_DATA = {
+  // SCORE300 Test Series (Phase-1) JEE (Main)-2026_Test-05 (75 Qs)
+  [JEE_2026_SCORE300_TEST_05.id]: { test: JEE_2026_SCORE300_TEST_05, questions: JEE_2026_SCORE300_TEST_05_QUESTIONS },
+  'jee-2026-score300-test-05': { test: JEE_2026_SCORE300_TEST_05, questions: JEE_2026_SCORE300_TEST_05_QUESTIONS },
+
   // JEE 2027: Thermodynamics Part 1 (25 Qs)
   [JEE_2027_THERMO_PART1_TEST.id]: { test: JEE_2027_THERMO_PART1_TEST, questions: JEE_2027_THERMO_PART1_QUESTIONS },
   'jee-2027-thermodynamics-part-1': { test: JEE_2027_THERMO_PART1_TEST, questions: JEE_2027_THERMO_PART1_QUESTIONS },
